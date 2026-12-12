@@ -4,6 +4,10 @@ A Python API that accepts a natural-language request, **creates its own TODO pla
 executes each step, and returns a **polished Microsoft Word (.docx)** business document.
 Built for the "Python AI Engineer - Autonomous Agents" 60-minute build challenge.
 
+## Scope, stated up front
+
+This was built in a single one-hour session as a timeboxed challenge, not as a product. The agent, the retry-and-fallback chain, the .docx output and the offline test suite are real and you can run them; there is no authentication, no queue, no persistence, and the LLM provider is a free one with a deterministic mock for tests. Treat it as a demonstration of the shape of an autonomous agent, sized to an hour, and judge it that way.
+
 ## What it does
 
 `POST /agent` with `{"request": "..."}` -> the agent:
